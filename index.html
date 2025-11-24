@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hortifruti Digital - Painel Horizontal</title>
+    
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Camadas de Fundo -->
+        <div id="fundo-principal"></div>
+        <div id="fundo-efeito"></div> 
+        
+        <!-- Logo (Direita) -->
+        <div id="logo-container" class="elemento-animado">
+            <img id="logo-img" src="" alt="Logo do Mercado"> 
+        </div>
+        
+        <!-- Selo (Esquerda) -->
+        <div id="selo-container" class="elemento-animado">
+            <img id="selo-img" src="" alt="Selo da Campanha">
+        </div>
+        
+        <!-- Produto (Centro) -->
+        <div id="produto-container" class="elemento-animado">
+            <img id="produto-img-ghost" src="" alt="">
+            <img id="produto-img" src="" alt="Foto do Produto">
+        </div>
+        
+        <!-- Placa do Nome (Esquerda) -->
+        <div id="descricao-container" class="elemento-animado">
+            <div class="placa-header">PRODUTO</div>
+            <p id="descricao-texto">Carregando ofertas...</p>
+        </div>
+        
+        <!-- Preço (Direita) -->
+        <div id="preco-container" class="elemento-animado">
+            <span class="label-apenas">APENAS</span>
+            <div class="preco-wrapper">
+                <span class="simbolo-real">R$</span>
+                <span id="preco-texto">--,--</span>
+            </div>
+            <span class="label-unidade">/kg</span>
+        </div>
+
+        <!-- Rodapé -->
+        <div id="footer-container" class="elemento-animado">
+            <div id="footer-text">
+                <i class="fas fa-check-circle"></i> 
+                <span id="qr-texto">Confira as ofertas</span> 
+            </div>
+        </div>
+        
+        <!-- QR Code -->
+        <div id="qrcode-container" class="elemento-animado">
+            <img id="qrcode-img" src="" alt="QR Code">
+        </div>
+    </div>
+
+    <!-- Lógica -->
+    <script src="script.js"></script>
+</body>
+</html>
